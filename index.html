@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdelrahman Mohamed — IT Service Delivery &amp; Operations Lead</title>
-<meta property="og:title" content="Abdelrahman Mohamed — IT Service Delivery &amp; Operations Lead">
+<title>Abdelrahman Mohamed | IT Service Delivery &amp; Operations Lead</title>
+<meta property="og:title" content="Abdelrahman Mohamed | IT Service Delivery &amp; Operations Lead">
 <meta name="description" content="IT Service Delivery &amp; Operations Lead in Riyadh, KSA. IT infrastructure, networking &amp; VoIP, Google Workspace, AWS, cybersecurity and IT budgeting.">
 <meta property="og:description" content="IT Service Delivery &amp; Operations Lead in Riyadh, KSA. IT infrastructure, networking &amp; VoIP, Google Workspace, AWS, cybersecurity and IT budgeting.">
 <meta property="og:image" content="https://htmlmaster22.github.io/profile.jpg">
@@ -537,6 +537,14 @@ body.ar .t-pts li,body.ar .proj-desc,body.ar .hero-role{line-height:1.9;}
 body.ar .section-label,body.ar .t-date,body.ar .proj-meta,body.ar .contact-label,body.ar .lang-level,body.ar .card-stat-lbl,body.ar .avail-tag{letter-spacing:0;}
 body.ar .proj-card::before{transform-origin:right;}
 .card-stat-num{direction:ltr;}
+#lang-switch{display:inline-flex;padding:3px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(6,182,212,.3);direction:ltr;}
+#lang-switch button{background:transparent;border:0;color:var(--muted);padding:6px 14px;border-radius:7px;font-size:.78rem;font-weight:700;cursor:none;transition:all .2s;font-family:inherit;white-space:nowrap;}
+#lang-switch button[lang=ar]{font-family:'Tajawal',sans-serif;font-size:.85rem;}
+#lang-switch button:hover{color:var(--white);}
+#lang-switch button.active{background:linear-gradient(135deg,var(--indigo),var(--cyan));color:#fff;box-shadow:0 0 16px rgba(6,182,212,.35);}
+#lang-switch button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;}
+.proj-icon{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;}
+.proj-icon svg{width:24px;height:24px;}
 .nav-logo{direction:ltr;unicode-bidi:isolate;}
 body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
 @media(max-width:1100px){.proj-grid{grid-template-columns:repeat(2,1fr);}}
@@ -546,7 +554,7 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
   .proj-featured{grid-column:auto;}
   #hero{padding-top:110px;padding-bottom:60px;}
   .contact-inner{gap:32px;}
-  body,a,button,#lang-btn,.btn-primary,.btn-ghost{cursor:auto;}
+  body,a,button,#lang-switch button,.btn-primary,.btn-ghost{cursor:auto;}
   #cursor-dot,#cursor-ring{display:none;}
 }
 @media(max-width:480px){.impact-num{font-size:1.9rem;}.hero-btns a{flex:1 1 auto;justify-content:center;}}
@@ -581,7 +589,7 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
     <li><a data-en="Education" data-ar="التعليم" href="#education">Education</a></li>
     <li><a data-en="Contact" data-ar="تواصل" href="#contact">Contact</a></li>
   </ul>
-  <button id="lang-btn" onclick="toggleLang()">عربي</button>
+  <div id="lang-switch" role="group" aria-label="Language / اللغة"><button type="button" data-lang="en" class="active" onclick="setLang('en')" lang="en">English</button><button type="button" data-lang="ar" onclick="setLang('ar')" lang="ar">العربية</button></div>
 </nav>
 
 <!-- HERO -->
@@ -589,10 +597,10 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
   <div class="container">
     <div class="hero-inner">
       <div class="hero-left reveal">
-        <div class="avail-tag"><div class="avail-dot"></div><span data-en="Riyadh, KSA · Open to Opportunities" data-ar="الرياض · متاح لفرص جديدة">Riyadh, KSA · Open to Opportunities</span></div>
+        <div class="avail-tag"><div class="avail-dot"></div><span data-en="Based in Riyadh, KSA" data-ar="مقيم في الرياض">Based in Riyadh, KSA</span></div>
         <h1 class="hero-name" data-en="Abdelrahman&lt;br&gt;Mohamed" data-ar="عبدالرحمن&lt;br&gt;محمد">Abdelrahman<br>Mohamed</h1>
         <div class="hero-typed"><span class="typed-prefix">&gt;</span> <span id="typed"></span><span class="typed-caret"></span></div>
-        <p class="hero-role" data-en="&lt;strong&gt;IT Service Delivery &amp;amp; Operations Lead&lt;/strong&gt;&lt;br&gt;I run IT operations end to end: infrastructure, networking and VoIP, Google Workspace, cloud, security and IT budgeting. Based in Riyadh, Saudi Arabia." data-ar="&lt;strong&gt;قائد تقديم خدمات وعمليات تقنية المعلومات&lt;/strong&gt;&lt;br&gt;أدير عمليات تقنية المعلومات من البداية للنهاية: البنية التحتية، الشبكات والاتصالات الصوتية، Google Workspace، السحابة، الأمن وميزانيات التقنية. مقيم في الرياض."><strong>IT Service Delivery &amp; Operations Lead</strong><br>I run IT operations end to end: infrastructure, networking and VoIP, Google Workspace, cloud, security and IT budgeting. Based in Riyadh, Saudi Arabia.</p>
+        <p class="hero-role" data-en="&lt;strong&gt;IT Service Delivery &amp;amp; Operations Lead&lt;/strong&gt;&lt;br&gt;I run IT operations for a company and its client projects in Riyadh: infrastructure, networks and VoIP, Google Workspace, cloud, security and budgets." data-ar="&lt;strong&gt;قائد تقديم خدمات وعمليات تقنية المعلومات&lt;/strong&gt;&lt;br&gt;أدير عمليات تقنية المعلومات لشركة ومشاريع عملائها في الرياض: البنية التحتية، الشبكات والاتصالات الصوتية، Google Workspace، السحابة، الأمن والميزانيات."><strong>IT Service Delivery &amp; Operations Lead</strong><br>I run IT operations for a company and its client projects in Riyadh: infrastructure, networks and VoIP, Google Workspace, cloud, security and budgets.</p>
         <div class="hero-btns">
           <a class="btn-primary" data-en="Get in Touch" data-ar="تواصل معي" href="#contact">Get in Touch</a>
           <a class="btn-ghost" data-en="View Experience" data-ar="خبراتي" href="#experience">View Experience</a>
@@ -620,10 +628,10 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
 <div class="impact-wrap">
   <div class="container">
     <div class="impact-grid">
-      <div class="impact-card reveal"><div class="impact-num"><span data-count="20">0</span>+</div><div class="impact-lbl" data-en="Client PBX domains administered" data-ar="نطاق PBX للعملاء تحت إدارتي">Client PBX domains administered</div></div>
-      <div class="impact-card reveal d1"><div class="impact-num"><span data-count="212">0</span></div><div class="impact-lbl" data-en="Seat contact center bid scoped" data-ar="مقعد في عرض مركز اتصال درسته فنياً">Seat contact center bid scoped</div></div>
-      <div class="impact-card reveal d2"><div class="impact-num"><span data-count="3">0</span></div><div class="impact-lbl" data-en="Countries worked in: KSA, Egypt, Türkiye" data-ar="دول عملت فيها: السعودية، مصر، تركيا">Countries worked in: KSA, Egypt, Türkiye</div></div>
-      <div class="impact-card reveal d3"><div class="impact-num"><span data-count="10">0</span>K+</div><div class="impact-lbl" data-en="LinkedIn followers for IT content" data-ar="متابع على لينكدإن لمحتوى تقني">LinkedIn followers for IT content</div></div>
+      <div class="impact-card reveal"><div class="impact-num"><span data-count="20">0</span>+</div><div class="impact-lbl" data-en="Client PBX domains I manage" data-ar="نطاق PBX للعملاء أديرها">Client PBX domains I manage</div></div>
+      <div class="impact-card reveal d1"><div class="impact-num"><span data-count="212">0</span></div><div class="impact-lbl" data-en="Seats in a contact center bid I scoped" data-ar="مقعد في عرض مركز اتصال أعددت دراسته الفنية">Seats in a contact center bid I scoped</div></div>
+      <div class="impact-card reveal d2"><div class="impact-num"><span data-count="3">0</span></div><div class="impact-lbl" data-en="Countries worked in: KSA, Egypt and Türkiye" data-ar="دول عملت فيها: السعودية، مصر، تركيا">Countries worked in: KSA, Egypt and Türkiye</div></div>
+      <div class="impact-card reveal d3"><div class="impact-num"><span data-count="10">0</span>K+</div><div class="impact-lbl" data-en="Followers on LinkedIn, where I post about IT" data-ar="متابع على لينكدإن، أنشر فيه محتوى تقني">Followers on LinkedIn, where I post about IT</div></div>
     </div>
   </div>
 </div>
@@ -728,35 +736,35 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
       <div class="t-item t-current">
         <div class="t-dot"></div>
         <div class="t-card">
-          <div class="t-date"><span data-en="Apr 2026 — Present" data-ar="أبريل 2026 — حتى الآن">Apr 2026 — Present</span> <span class="now-pill" data-en="Current" data-ar="الحالي">Current</span></div>
+          <div class="t-date"><span data-en="Apr 2026 – Present" data-ar="أبريل 2026 – حتى الآن">Apr 2026 – Present</span> <span class="now-pill" data-en="Current" data-ar="الحالي">Current</span></div>
           <div class="t-title" data-en="IT Service Delivery &amp; Operations Lead" data-ar="قائد تقديم خدمات وعمليات تقنية المعلومات">IT Service Delivery &amp; Operations Lead</div>
           <div class="t-co" data-en="Silah Tamkeen · Riyadh, Saudi Arabia" data-ar="صلة تمكين · الرياض، المملكة العربية السعودية">Silah Tamkeen · Riyadh, Saudi Arabia</div>
           <ul class="t-pts">
-            <li data-en="Run IT operations and service delivery for the company and its client projects, leading a small support team" data-ar="أدير عمليات تقنية المعلومات وتقديم الخدمات للشركة ومشاريع عملائها، وأقود فريق دعم صغير">Run IT operations and service delivery for the company and its client projects, leading a small support team</li>
-            <li data-en="Administer Google Workspace, FusionPBX (20+ client domains), WordPress and DNS" data-ar="أدير Google Workspace و FusionPBX (أكثر من 20 نطاق للعملاء) و WordPress و DNS">Administer Google Workspace, FusionPBX (20+ client domains), WordPress and DNS</li>
-            <li data-en="Lead critical incidents: coordinate vendors and support staff, and fix escalations directly when needed" data-ar="أقود معالجة الحوادث الحرجة: تنسيق الموردين وفريق الدعم، وحل التصعيدات مباشرة عند الحاجة">Lead critical incidents: coordinate vendors and support staff, and fix escalations directly when needed</li>
-            <li data-en="Pre-sales technical scoping, including a 212-seat, 36-month contact center bid (infrastructure BOQs, licensing, compliance)" data-ar="الدراسة الفنية لما قبل البيع، ومنها عرض مركز اتصال بـ 212 مقعد لمدة 36 شهر (جداول كميات البنية التحتية، التراخيص، الامتثال)">Pre-sales technical scoping, including a 212-seat, 36-month contact center bid (infrastructure BOQs, licensing, compliance)</li>
-            <li data-en="Prepare IT budgets, quotations and procurement for new centers and projects" data-ar="إعداد ميزانيات تقنية المعلومات وعروض الأسعار والمشتريات للمراكز والمشاريع الجديدة">Prepare IT budgets, quotations and procurement for new centers and projects</li>
-            <li data-en="Wrote an ISO 27001 aligned Information Security Policy and a BC/DR plan (ISO 22301) for DGA licensing" data-ar="كتبت سياسة أمن معلومات متوافقة مع ISO 27001 وخطة استمرارية أعمال وتعافي من الكوارث (ISO 22301) لترخيص هيئة الحكومة الرقمية">Wrote an ISO 27001 aligned Information Security Policy and a BC/DR plan (ISO 22301) for DGA licensing</li>
-            <li data-en="Plan and coordinate server migrations to cloud hosting" data-ar="تخطيط وتنسيق ترحيل الخوادم إلى الاستضافة السحابية">Plan and coordinate server migrations to cloud hosting</li>
-            <li data-en="Built automated Asana workflows with intake forms and cross-department notifications" data-ar="بنيت مسارات عمل مؤتمتة على Asana بنماذج استقبال وإشعارات بين الأقسام">Built automated Asana workflows with intake forms and cross-department notifications</li>
+            <li data-en="I run IT operations and service delivery for Silah and its client projects, and lead a small support team" data-ar="أدير عمليات تقنية المعلومات وتقديم الخدمات في صلة ومشاريع عملائها، وأقود فريق دعم صغير">I run IT operations and service delivery for Silah and its client projects, and lead a small support team</li>
+            <li data-en="Admin for Google Workspace, FusionPBX (20+ client domains), WordPress and DNS" data-ar="مسؤول عن إدارة Google Workspace و FusionPBX (أكثر من 20 نطاق للعملاء) و WordPress و DNS">Admin for Google Workspace, FusionPBX (20+ client domains), WordPress and DNS</li>
+            <li data-en="Handle critical incidents: I coordinate vendors and support staff, and fix escalations myself when needed" data-ar="أتولى الحوادث الحرجة: أنسق بين الموردين وفريق الدعم، وأحل التصعيدات بنفسي عند الحاجة">Handle critical incidents: I coordinate vendors and support staff, and fix escalations myself when needed</li>
+            <li data-en="Do the technical scoping for sales bids, including a 212-seat, 36-month contact center bid (BOQs, licensing, compliance)" data-ar="أعد الدراسة الفنية لعروض المبيعات، ومنها عرض مركز اتصال بـ 212 مقعد لمدة 36 شهر (جداول الكميات، التراخيص، الامتثال)">Do the technical scoping for sales bids, including a 212-seat, 36-month contact center bid (BOQs, licensing, compliance)</li>
+            <li data-en="Prepare IT budgets, quotations and procurement for new centers and projects" data-ar="أجهز ميزانيات التقنية وعروض الأسعار والمشتريات للمراكز والمشاريع الجديدة">Prepare IT budgets, quotations and procurement for new centers and projects</li>
+            <li data-en="Wrote the Information Security Policy (ISO 27001) and the BC/DR plan (ISO 22301) for DGA licensing" data-ar="كتبت سياسة أمن المعلومات (ISO 27001) وخطة استمرارية الأعمال والتعافي من الكوارث (ISO 22301) لترخيص هيئة الحكومة الرقمية">Wrote the Information Security Policy (ISO 27001) and the BC/DR plan (ISO 22301) for DGA licensing</li>
+            <li data-en="Plan and coordinate server migrations to cloud hosting" data-ar="أخطط وأنسق ترحيل الخوادم إلى الاستضافة السحابية">Plan and coordinate server migrations to cloud hosting</li>
+            <li data-en="Set up Asana workflows with intake forms and notifications between departments" data-ar="جهزت مسارات عمل على Asana بنماذج استقبال وإشعارات بين الأقسام">Set up Asana workflows with intake forms and notifications between departments</li>
           </ul>
-          <div class="badge-chips"><span class="badge indigo">Google Workspace</span><span class="badge cyan">FusionPBX / VoIP</span><span class="badge pink">ISO 27001</span><span class="badge amber">IT Budgeting</span><span class="badge indigo">AWS</span><span class="badge cyan">Asana Automation</span></div>
+          <div class="badge-chips"><span class="badge indigo">Google Workspace</span><span class="badge cyan">FusionPBX / VoIP</span><span class="badge pink">ISO 27001</span><span class="badge amber">IT Budgeting</span><span class="badge indigo">AWS</span><span class="badge cyan">Asana</span></div>
         </div>
       </div>
       <div class="t-item">
         <div class="t-dot"></div>
         <div class="t-card">
-          <div class="t-date"><span data-en="Jan 2026 — Apr 2026" data-ar="يناير 2026 — أبريل 2026">Jan 2026 — Apr 2026</span></div>
+          <div class="t-date"><span data-en="Jan 2026 – Apr 2026" data-ar="يناير 2026 – أبريل 2026">Jan 2026 – Apr 2026</span></div>
           <div class="t-title" data-en="IT &amp; Digital Transformation Lead" data-ar="قائد تقنية المعلومات والتحول الرقمي">IT &amp; Digital Transformation Lead</div>
           <div class="t-co" data-en="Hussein Motors · Riyadh, Saudi Arabia" data-ar="حسين للسيارات · الرياض، المملكة العربية السعودية">Hussein Motors · Riyadh, Saudi Arabia</div>
           <ul class="t-pts">
-            <li data-en="Led digital transformation initiatives integrating IT infrastructure with sales and marketing operations" data-ar="قدت مبادرات التحول الرقمي وربط البنية التقنية بعمليات المبيعات والتسويق">Led digital transformation initiatives integrating IT infrastructure with sales and marketing operations</li>
-            <li data-en="Built a centralized lead management system to track and sync sales pipeline status" data-ar="بنيت نظام مركزي لإدارة العملاء المحتملين ومتابعة حالة مسار المبيعات">Built a centralized lead management system to track and sync sales pipeline status</li>
-            <li data-en="Implemented missed-call recovery workflows that increased sales conversion" data-ar="طبقت مسارات لاسترجاع المكالمات الفائتة رفعت نسبة تحويل المبيعات">Implemented missed-call recovery workflows that increased sales conversion</li>
-            <li data-en="Developed an internal web application for the POS-to-maintenance workflow" data-ar="طورت تطبيق ويب داخلي لمسار العمل من نقطة البيع إلى الصيانة">Developed an internal web application for the POS-to-maintenance workflow</li>
-            <li data-en="Designed an AI-powered website assistant for after-hours customer engagement" data-ar="صممت مساعد ذكي للموقع للتفاعل مع العملاء خارج أوقات الدوام">Designed an AI-powered website assistant for after-hours customer engagement</li>
-            <li data-en="Built Power BI dashboards for pricing and sales analytics, and analyzed marketing ROI across TikTok and Snapchat" data-ar="بنيت لوحات Power BI لتحليل الأسعار والمبيعات، وحللت عائد التسويق على تيك توك وسناب شات">Built Power BI dashboards for pricing and sales analytics, and analyzed marketing ROI across TikTok and Snapchat</li>
+            <li data-en="Led the digital transformation work that connected IT with sales and marketing" data-ar="قدت أعمال التحول الرقمي وربطت التقنية بالمبيعات والتسويق">Led the digital transformation work that connected IT with sales and marketing</li>
+            <li data-en="Built a central lead management system so sales could track every lead and its status" data-ar="بنيت نظام مركزي لإدارة العملاء المحتملين يتابع فيه فريق المبيعات كل عميل وحالته">Built a central lead management system so sales could track every lead and its status</li>
+            <li data-en="Set up a missed-call recovery process that raised sales conversion" data-ar="جهزت آلية لاسترجاع المكالمات الفائتة رفعت نسبة تحويل المبيعات">Set up a missed-call recovery process that raised sales conversion</li>
+            <li data-en="Built an internal web app for the POS to maintenance handover" data-ar="بنيت تطبيق ويب داخلي لتسليم الطلبات من نقطة البيع إلى الصيانة">Built an internal web app for the POS to maintenance handover</li>
+            <li data-en="Designed an AI assistant for the website to answer customers after hours" data-ar="صممت مساعد ذكي للموقع يرد على العملاء خارج أوقات الدوام">Designed an AI assistant for the website to answer customers after hours</li>
+            <li data-en="Built Power BI dashboards for pricing and sales, and compared marketing ROI on TikTok and Snapchat" data-ar="بنيت لوحات Power BI للأسعار والمبيعات، وقارنت عائد التسويق بين تيك توك وسناب شات">Built Power BI dashboards for pricing and sales, and compared marketing ROI on TikTok and Snapchat</li>
           </ul>
           <div class="badge-chips"><span class="badge amber">Digital Transformation</span><span class="badge indigo">Power BI</span><span class="badge pink">AI Assistant</span><span class="badge cyan">Lead Management</span></div>
         </div>
@@ -764,15 +772,15 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
       <div class="t-item">
         <div class="t-dot"></div>
         <div class="t-card">
-          <div class="t-date"><span data-en="Jun 2025 — Jan 2026" data-ar="يونيو 2025 — يناير 2026">Jun 2025 — Jan 2026</span></div>
+          <div class="t-date"><span data-en="Jun 2025 – Jan 2026" data-ar="يونيو 2025 – يناير 2026">Jun 2025 – Jan 2026</span></div>
           <div class="t-title" data-en="Information Technology Specialist" data-ar="أخصائي تقنية معلومات">Information Technology Specialist</div>
           <div class="t-co" data-en="SummerTown Real Estate · Riyadh, Saudi Arabia" data-ar="سمر تاون العقارية · الرياض، المملكة العربية السعودية">SummerTown Real Estate · Riyadh, Saudi Arabia</div>
           <ul class="t-pts">
-            <li data-en="Delivered complete IT infrastructure setup: cabling, networking, CCTV and access control systems" data-ar="نفذت تجهيز البنية التحتية كاملة: التمديدات، الشبكات، كاميرات المراقبة وأنظمة التحكم بالدخول">Delivered complete IT infrastructure setup: cabling, networking, CCTV and access control systems</li>
-            <li data-en="Managed Active Directory, user accounts and device security across departments" data-ar="أدرت Active Directory وحسابات المستخدمين وأمن الأجهزة في جميع الأقسام">Managed Active Directory, user accounts and device security across departments</li>
-            <li data-en="Implemented and supported Teams, Outlook and SharePoint for company-wide collaboration" data-ar="طبقت ودعمت Teams و Outlook و SharePoint للعمل المشترك على مستوى الشركة">Implemented and supported Teams, Outlook and SharePoint for company-wide collaboration</li>
-            <li data-en="Supervised IT asset management, documentation and vendor coordination" data-ar="أشرفت على إدارة الأصول التقنية والتوثيق والتنسيق مع الموردين">Supervised IT asset management, documentation and vendor coordination</li>
-            <li data-en="Led setup of a PC gaming café project: LAN, gaming PCs and network stability" data-ar="قدت تجهيز مشروع مقهى ألعاب: الشبكة المحلية، أجهزة الألعاب واستقرار الشبكة">Led setup of a PC gaming café project: LAN, gaming PCs and network stability</li>
+            <li data-en="Set up the office IT from scratch: cabling, network, CCTV and access control" data-ar="جهزت تقنية المكتب من الصفر: التمديدات، الشبكة، كاميرات المراقبة والتحكم بالدخول">Set up the office IT from scratch: cabling, network, CCTV and access control</li>
+            <li data-en="Managed Active Directory, user accounts and device security for all departments" data-ar="أدرت Active Directory وحسابات المستخدمين وأمن الأجهزة لكل الأقسام">Managed Active Directory, user accounts and device security for all departments</li>
+            <li data-en="Rolled out and supported Teams, Outlook and SharePoint" data-ar="فعّلت ودعمت Teams و Outlook و SharePoint">Rolled out and supported Teams, Outlook and SharePoint</li>
+            <li data-en="Looked after IT assets, documentation and vendors" data-ar="تابعت الأصول التقنية والتوثيق والموردين">Looked after IT assets, documentation and vendors</li>
+            <li data-en="Set up a PC gaming café project: LAN, gaming PCs and a stable network" data-ar="جهزت مشروع مقهى ألعاب: الشبكة المحلية، أجهزة الألعاب واستقرار الاتصال">Set up a PC gaming café project: LAN, gaming PCs and a stable network</li>
           </ul>
           <div class="badge-chips"><span class="badge indigo">Active Directory</span><span class="badge cyan">Networking</span><span class="badge pink">Microsoft 365</span><span class="badge amber">Infrastructure</span></div>
         </div>
@@ -780,12 +788,12 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
       <div class="t-item">
         <div class="t-dot"></div>
         <div class="t-card">
-          <div class="t-date"><span data-en="Apr 2025 — Apr 2026" data-ar="أبريل 2025 — أبريل 2026">Apr 2025 — Apr 2026</span></div>
+          <div class="t-date"><span data-en="Apr 2025 – Apr 2026" data-ar="أبريل 2025 – أبريل 2026">Apr 2025 – Apr 2026</span></div>
           <div class="t-title" data-en="Network Support Engineer" data-ar="مهندس دعم شبكات">Network Support Engineer</div>
           <div class="t-co" data-en="MobiMatter · Part-time, Remote (UAE)" data-ar="MobiMatter · دوام جزئي عن بُعد (الإمارات)">MobiMatter · Part-time, Remote (UAE)</div>
           <ul class="t-pts">
-            <li data-en="Provided network and eSIM technical support for mobile connectivity customers" data-ar="قدمت الدعم الفني للشبكات وشرائح eSIM لعملاء خدمات الاتصال المتنقل">Provided network and eSIM technical support for mobile connectivity customers</li>
-            <li data-en="Part-time remote role held alongside full-time positions" data-ar="دور جزئي عن بُعد بجانب الوظائف بدوام كامل">Part-time remote role held alongside full-time positions</li>
+            <li data-en="Network and eSIM technical support for mobile connectivity customers" data-ar="دعم فني للشبكات وشرائح eSIM لعملاء خدمات الاتصال المتنقل">Network and eSIM technical support for mobile connectivity customers</li>
+            <li data-en="Part-time and remote, alongside my full-time jobs" data-ar="دوام جزئي عن بُعد بجانب وظائفي بدوام كامل">Part-time and remote, alongside my full-time jobs</li>
           </ul>
           <div class="badge-chips"><span class="badge cyan">eSIM</span><span class="badge indigo">Mobile Networking</span><span class="badge pink">Remote Support</span></div>
         </div>
@@ -793,12 +801,12 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
       <div class="t-item">
         <div class="t-dot"></div>
         <div class="t-card">
-          <div class="t-date"><span data-en="Nov 2024 — May 2025" data-ar="نوفمبر 2024 — مايو 2025">Nov 2024 — May 2025</span></div>
+          <div class="t-date"><span data-en="Nov 2024 – May 2025" data-ar="نوفمبر 2024 – مايو 2025">Nov 2024 – May 2025</span></div>
           <div class="t-title" data-en="Tech Sales Engineer" data-ar="مهندس مبيعات تقنية">Tech Sales Engineer</div>
           <div class="t-co" data-en="INTELCIA · Cairo, Egypt" data-ar="INTELCIA · القاهرة، مصر">INTELCIA · Cairo, Egypt</div>
           <ul class="t-pts">
-            <li data-en="Resolved customer-reported hardware, software and network issues" data-ar="حللت مشاكل العملاء في الأجهزة والبرامج والشبكات">Resolved customer-reported hardware, software and network issues</li>
-            <li data-en="Combined technical troubleshooting with sales support for customers" data-ar="جمعت بين المعالجة الفنية ودعم المبيعات للعملاء">Combined technical troubleshooting with sales support for customers</li>
+            <li data-en="Solved customers&#x27; hardware, software and network problems" data-ar="حللت مشاكل العملاء في الأجهزة والبرامج والشبكات">Solved customers' hardware, software and network problems</li>
+            <li data-en="Combined technical troubleshooting with sales support" data-ar="جمعت بين المعالجة الفنية ودعم المبيعات">Combined technical troubleshooting with sales support</li>
           </ul>
           <div class="badge-chips"><span class="badge indigo">Troubleshooting</span><span class="badge cyan">Networking</span><span class="badge amber">Technical Sales</span></div>
         </div>
@@ -806,12 +814,12 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
       <div class="t-item">
         <div class="t-dot"></div>
         <div class="t-card">
-          <div class="t-date"><span data-en="Feb 2024 — Oct 2024" data-ar="فبراير 2024 — أكتوبر 2024">Feb 2024 — Oct 2024</span></div>
+          <div class="t-date"><span data-en="Feb 2024 – Oct 2024" data-ar="فبراير 2024 – أكتوبر 2024">Feb 2024 – Oct 2024</span></div>
           <div class="t-title" data-en="Technical Solutions &amp; Sales Engineer" data-ar="مهندس حلول تقنية ومبيعات">Technical Solutions &amp; Sales Engineer</div>
           <div class="t-co" data-en="LOKAL · Riyadh, Saudi Arabia" data-ar="LOKAL · الرياض، المملكة العربية السعودية">LOKAL · Riyadh, Saudi Arabia</div>
           <ul class="t-pts">
-            <li data-en="Supported the company mission to transform the local hotel industry" data-ar="ساهمت في دعم توجه الشركة لتطوير قطاع الفنادق المحلي">Supported the company mission to transform the local hotel industry</li>
-            <li data-en="Worked with the Market Research team to gather, analyze and interpret data for strategic decisions" data-ar="عملت مع فريق أبحاث السوق على جمع البيانات وتحليلها لدعم القرارات الاستراتيجية">Worked with the Market Research team to gather, analyze and interpret data for strategic decisions</li>
+            <li data-en="Worked on technical solutions and sales for a company focused on the local hotel industry" data-ar="عملت على الحلول التقنية والمبيعات في شركة تركز على قطاع الفنادق المحلي">Worked on technical solutions and sales for a company focused on the local hotel industry</li>
+            <li data-en="Worked with the market research team to collect and analyze data for business decisions" data-ar="عملت مع فريق أبحاث السوق على جمع البيانات وتحليلها لدعم قرارات العمل">Worked with the market research team to collect and analyze data for business decisions</li>
           </ul>
           <div class="badge-chips"><span class="badge pink">Solutions</span><span class="badge amber">Market Research</span><span class="badge cyan">Operations</span></div>
         </div>
@@ -819,12 +827,12 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
       <div class="t-item">
         <div class="t-dot"></div>
         <div class="t-card">
-          <div class="t-date"><span data-en="Jun 2023 — Feb 2024" data-ar="يونيو 2023 — فبراير 2024">Jun 2023 — Feb 2024</span></div>
+          <div class="t-date"><span data-en="Jun 2023 – Feb 2024" data-ar="يونيو 2023 – فبراير 2024">Jun 2023 – Feb 2024</span></div>
           <div class="t-title" data-en="DevOps &amp; Solutions Sales Specialist" data-ar="أخصائي DevOps ومبيعات الحلول">DevOps &amp; Solutions Sales Specialist</div>
           <div class="t-co" data-en="EARTech Information Technology · Istanbul, Türkiye" data-ar="EARTech لتقنية المعلومات · إسطنبول، تركيا">EARTech Information Technology · Istanbul, Türkiye</div>
           <ul class="t-pts">
-            <li data-en="Worked on Azure services, DevOps and IT services delivery" data-ar="عملت على خدمات Azure و DevOps وتقديم خدمات تقنية المعلومات">Worked on Azure services, DevOps and IT services delivery</li>
-            <li data-en="Applied COBIT 2019 foundation practices" data-ar="طبقت أساسيات إطار COBIT 2019">Applied COBIT 2019 foundation practices</li>
+            <li data-en="Worked on Azure services, DevOps and IT services" data-ar="عملت على خدمات Azure و DevOps وخدمات تقنية المعلومات">Worked on Azure services, DevOps and IT services</li>
+            <li data-en="Used the COBIT 2019 framework" data-ar="استخدمت إطار COBIT 2019">Used the COBIT 2019 framework</li>
           </ul>
           <div class="badge-chips"><span class="badge indigo">Azure</span><span class="badge cyan">DevOps</span><span class="badge pink">COBIT 2019</span></div>
         </div>
@@ -836,63 +844,63 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
 <!-- PROJECTS -->
 <section id="projects" style="background:var(--dark2);">
   <div class="container">
-    <div class="section-label reveal" data-en="What I&#x27;ve Built" data-ar="ما أنجزته">What I've Built</div>
+    <div class="section-label reveal" data-en="What I&#x27;ve Built" data-ar="من أعمالي">What I've Built</div>
     <h2 class="section-title reveal" data-en="Key &lt;span&gt;Projects&lt;/span&gt;" data-ar="أبرز &lt;span&gt;المشاريع&lt;/span&gt;">Key <span>Projects</span></h2>
     <div class="proj-grid">
       <div class="proj-card proj-featured">
-        <span class="proj-emoji">⚡</span>
-        <div class="proj-meta" data-en="2024 — Present · Live product" data-ar="2024 — حتى الآن · منتج فعلي">2024 — Present · Live product</div>
-        <div class="proj-name" data-en="NexCRM — CRM SaaS for Saudi SMBs" data-ar="NexCRM — منصة CRM للمنشآت السعودية">NexCRM — CRM SaaS for Saudi SMBs</div>
-        <div class="proj-desc" data-en="Independently built and operate a CRM SaaS platform for the Saudi SMB market, with AI-powered lead scoring, a WhatsApp-integrated inbox and automated sales workflows. Serves active paying clients across multiple industries." data-ar="بنيت وأشغّل بشكل مستقل منصة CRM سحابية لسوق المنشآت الصغيرة والمتوسطة في السعودية، فيها تقييم ذكي للعملاء المحتملين، صندوق وارد مرتبط بالواتساب ومسارات مبيعات مؤتمتة. تخدم عملاء فعليين بعدة قطاعات.">Independently built and operate a CRM SaaS platform for the Saudi SMB market, with AI-powered lead scoring, a WhatsApp-integrated inbox and automated sales workflows. Serves active paying clients across multiple industries.</div>
-        <div class="proj-tags"><span class="proj-tag">SaaS</span><span class="proj-tag">Full-Stack</span><span class="proj-tag">AI Lead Scoring</span><span class="proj-tag">WhatsApp</span></div>
+        <div class="proj-icon" style="background:rgba(79,70,229,.12);border:1px solid rgba(79,70,229,.25);"><svg viewBox="0 0 24 24" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+        <div class="proj-meta" data-en="Since 2024 · Live" data-ar="منذ 2024 · يعمل حالياً">Since 2024 · Live</div>
+        <div class="proj-name" data-en="NexCRM: CRM for Saudi SMBs" data-ar="NexCRM: نظام CRM للمنشآت السعودية">NexCRM: CRM for Saudi SMBs</div>
+        <div class="proj-desc" data-en="I built NexCRM on my own and still run it. It&#x27;s a CRM for small and mid-size Saudi businesses with AI lead scoring, a WhatsApp inbox and automated sales workflows. It has paying clients in several industries." data-ar="بنيت NexCRM بنفسي وما زلت أشغّله. نظام CRM للمنشآت الصغيرة والمتوسطة في السعودية، فيه تقييم ذكي للعملاء المحتملين، صندوق وارد للواتساب ومسارات مبيعات مؤتمتة. عنده عملاء يدفعون في أكثر من قطاع.">I built NexCRM on my own and still run it. It&#x27;s a CRM for small and mid-size Saudi businesses with AI lead scoring, a WhatsApp inbox and automated sales workflows. It has paying clients in several industries.</div>
+        <div class="proj-tags"><span class="proj-tag">SaaS</span><span class="proj-tag">Full Stack</span><span class="proj-tag">AI Lead Scoring</span><span class="proj-tag">WhatsApp</span></div>
       </div>
       <div class="proj-card">
-        <span class="proj-emoji">📞</span>
+        <div class="proj-icon" style="background:rgba(6,182,212,.12);border:1px solid rgba(6,182,212,.25);"><svg viewBox="0 0 24 24" fill="none" stroke="#67E8F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div>
         <div class="proj-meta" data-en="2026" data-ar="2026">2026</div>
         <div class="proj-name" data-en="212-Seat Contact Center Bid" data-ar="عرض مركز اتصال بـ 212 مقعد">212-Seat Contact Center Bid</div>
-        <div class="proj-desc" data-en="Technical scoping for a 212-seat, 36-month contact center bid at Silah Tamkeen: infrastructure BOQs, licensing and compliance requirements." data-ar="الدراسة الفنية لعرض مركز اتصال بـ 212 مقعد لمدة 36 شهر في صلة تمكين: جداول كميات البنية التحتية، التراخيص ومتطلبات الامتثال.">Technical scoping for a 212-seat, 36-month contact center bid at Silah Tamkeen: infrastructure BOQs, licensing and compliance requirements.</div>
+        <div class="proj-desc" data-en="Technical scoping for a 212-seat, 36-month contact center bid at Silah Tamkeen. I prepared the infrastructure BOQs, licensing and compliance requirements." data-ar="الدراسة الفنية لعرض مركز اتصال بـ 212 مقعد لمدة 36 شهر في صلة تمكين. جهزت جداول كميات البنية التحتية والتراخيص ومتطلبات الامتثال.">Technical scoping for a 212-seat, 36-month contact center bid at Silah Tamkeen. I prepared the infrastructure BOQs, licensing and compliance requirements.</div>
         <div class="proj-tags"><span class="proj-tag">Pre-Sales</span><span class="proj-tag">BOQ</span><span class="proj-tag">Contact Center</span></div>
       </div>
       <div class="proj-card">
-        <span class="proj-emoji">🛡️</span>
+        <div class="proj-icon" style="background:rgba(236,72,153,.12);border:1px solid rgba(236,72,153,.25);"><svg viewBox="0 0 24 24" fill="none" stroke="#F9A8D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
         <div class="proj-meta" data-en="2026" data-ar="2026">2026</div>
-        <div class="proj-name" data-en="Information Security Policy &amp; BC/DR Plan" data-ar="سياسة أمن المعلومات وخطة استمرارية الأعمال">Information Security Policy & BC/DR Plan</div>
-        <div class="proj-desc" data-en="Wrote an ISO 27001 aligned Information Security Policy and a business continuity / disaster recovery plan (ISO 22301) to support DGA licensing." data-ar="كتبت سياسة أمن معلومات متوافقة مع ISO 27001 وخطة استمرارية أعمال وتعافي من الكوارث (ISO 22301) لدعم ترخيص هيئة الحكومة الرقمية.">Wrote an ISO 27001 aligned Information Security Policy and a business continuity / disaster recovery plan (ISO 22301) to support DGA licensing.</div>
+        <div class="proj-name" data-en="Security Policy &amp; BC/DR Plan" data-ar="سياسة أمن المعلومات وخطة استمرارية الأعمال">Security Policy &amp; BC/DR Plan</div>
+        <div class="proj-desc" data-en="An Information Security Policy aligned with ISO 27001 and a BC/DR plan based on ISO 22301, written for DGA licensing." data-ar="سياسة أمن معلومات متوافقة مع ISO 27001 وخطة استمرارية أعمال وتعافي من الكوارث على أساس ISO 22301، كتبتها لترخيص هيئة الحكومة الرقمية.">An Information Security Policy aligned with ISO 27001 and a BC/DR plan based on ISO 22301, written for DGA licensing.</div>
         <div class="proj-tags"><span class="proj-tag">ISO 27001</span><span class="proj-tag">ISO 22301</span><span class="proj-tag">Compliance</span></div>
       </div>
       <div class="proj-card">
-        <span class="proj-emoji">🎫</span>
+        <div class="proj-icon" style="background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.25);"><svg viewBox="0 0 24 24" fill="none" stroke="#FCD34D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div>
         <div class="proj-meta" data-en="2025" data-ar="2025">2025</div>
         <div class="proj-name" data-en="IT Ticketing System" data-ar="نظام تذاكر الدعم الفني">IT Ticketing System</div>
-        <div class="proj-desc" data-en="Designed and built an IT help desk system modeled on real support workflows: ticket creation, prioritization, tracking and resolution." data-ar="صممت وبنيت نظام مكتب مساعدة تقني مبني على مسارات الدعم الفعلية: فتح التذاكر، تحديد الأولوية، المتابعة والحل.">Designed and built an IT help desk system modeled on real support workflows: ticket creation, prioritization, tracking and resolution.</div>
-        <div class="proj-tags"><span class="proj-tag">Help Desk</span><span class="proj-tag">Incident Management</span><span class="proj-tag">Issue Tracking</span></div>
+        <div class="proj-desc" data-en="A help desk system I designed around real IT support work: opening tickets, setting priority, tracking and closing them." data-ar="نظام مكتب مساعدة صممته على طريقة العمل الفعلية في الدعم الفني: فتح التذاكر، تحديد الأولوية، المتابعة والإغلاق.">A help desk system I designed around real IT support work: opening tickets, setting priority, tracking and closing them.</div>
+        <div class="proj-tags"><span class="proj-tag">Help Desk</span><span class="proj-tag">Incident Management</span></div>
       </div>
       <div class="proj-card">
-        <span class="proj-emoji">🤖</span>
+        <div class="proj-icon" style="background:rgba(79,70,229,.12);border:1px solid rgba(79,70,229,.25);"><svg viewBox="0 0 24 24" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
         <div class="proj-meta" data-en="2026" data-ar="2026">2026</div>
-        <div class="proj-name" data-en="AI Website Assistant &amp; Lead Recovery" data-ar="مساعد الموقع الذكي واسترجاع العملاء">AI Website Assistant & Lead Recovery</div>
-        <div class="proj-desc" data-en="At Hussein Motors: designed an AI website assistant for after-hours customer engagement, plus missed-call recovery workflows and a centralized lead management system." data-ar="في حسين للسيارات: صممت مساعد ذكي للموقع للتفاعل مع العملاء خارج الدوام، مع مسارات استرجاع المكالمات الفائتة ونظام مركزي لإدارة العملاء المحتملين.">At Hussein Motors: designed an AI website assistant for after-hours customer engagement, plus missed-call recovery workflows and a centralized lead management system.</div>
+        <div class="proj-name" data-en="AI Website Assistant &amp; Lead Recovery" data-ar="مساعد الموقع الذكي واسترجاع العملاء">AI Website Assistant &amp; Lead Recovery</div>
+        <div class="proj-desc" data-en="For Hussein Motors I designed a website assistant that answers customers after hours, a missed-call recovery process and a central lead management system." data-ar="في حسين للسيارات صممت مساعد للموقع يرد على العملاء خارج الدوام، وآلية لاسترجاع المكالمات الفائتة، ونظام مركزي لإدارة العملاء المحتملين.">For Hussein Motors I designed a website assistant that answers customers after hours, a missed-call recovery process and a central lead management system.</div>
         <div class="proj-tags"><span class="proj-tag">AI</span><span class="proj-tag">Lead Management</span><span class="proj-tag">Power BI</span></div>
       </div>
       <div class="proj-card">
-        <span class="proj-emoji">🏢</span>
+        <div class="proj-icon" style="background:rgba(6,182,212,.12);border:1px solid rgba(6,182,212,.25);"><svg viewBox="0 0 24 24" fill="none" stroke="#67E8F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></div>
         <div class="proj-meta" data-en="2025" data-ar="2025">2025</div>
-        <div class="proj-name" data-en="Full IT Infrastructure Setup" data-ar="تجهيز بنية تحتية تقنية كاملة">Full IT Infrastructure Setup</div>
-        <div class="proj-desc" data-en="Complete office IT build-out at SummerTown Real Estate: cabling, networking, CCTV, access control, Active Directory and Microsoft 365 collaboration tools." data-ar="تجهيز تقني كامل لمكاتب سمر تاون العقارية: التمديدات، الشبكات، كاميرات المراقبة، التحكم بالدخول، Active Directory وأدوات Microsoft 365.">Complete office IT build-out at SummerTown Real Estate: cabling, networking, CCTV, access control, Active Directory and Microsoft 365 collaboration tools.</div>
+        <div class="proj-name" data-en="Office IT Infrastructure Setup" data-ar="تجهيز البنية التقنية للمكتب">Office IT Infrastructure Setup</div>
+        <div class="proj-desc" data-en="Full office IT setup at SummerTown Real Estate: cabling, network, CCTV, access control, Active Directory and Microsoft 365." data-ar="تجهيز تقني كامل لمكتب سمر تاون العقارية: التمديدات، الشبكة، كاميرات المراقبة، التحكم بالدخول، Active Directory و Microsoft 365.">Full office IT setup at SummerTown Real Estate: cabling, network, CCTV, access control, Active Directory and Microsoft 365.</div>
         <div class="proj-tags"><span class="proj-tag">Networking</span><span class="proj-tag">Active Directory</span><span class="proj-tag">Microsoft 365</span></div>
       </div>
       <div class="proj-card">
-        <span class="proj-emoji">⚙️</span>
+        <div class="proj-icon" style="background:rgba(236,72,153,.12);border:1px solid rgba(236,72,153,.25);"><svg viewBox="0 0 24 24" fill="none" stroke="#F9A8D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg></div>
         <div class="proj-meta" data-en="2026" data-ar="2026">2026</div>
         <div class="proj-name" data-en="Asana Workflow Automation" data-ar="أتمتة مسارات العمل على Asana">Asana Workflow Automation</div>
-        <div class="proj-desc" data-en="Automated Asana workflows with intake forms and cross-department notifications for IT requests at Silah Tamkeen." data-ar="مسارات عمل مؤتمتة على Asana بنماذج استقبال وإشعارات بين الأقسام لطلبات تقنية المعلومات في صلة تمكين.">Automated Asana workflows with intake forms and cross-department notifications for IT requests at Silah Tamkeen.</div>
-        <div class="proj-tags"><span class="proj-tag">Asana</span><span class="proj-tag">Automation</span><span class="proj-tag">Service Desk</span></div>
+        <div class="proj-desc" data-en="Asana workflows at Silah Tamkeen with intake forms and automatic notifications between departments for IT requests." data-ar="مسارات عمل على Asana في صلة تمكين بنماذج استقبال وإشعارات تلقائية بين الأقسام لطلبات التقنية.">Asana workflows at Silah Tamkeen with intake forms and automatic notifications between departments for IT requests.</div>
+        <div class="proj-tags"><span class="proj-tag">Asana</span><span class="proj-tag">Automation</span></div>
       </div>
       <div class="proj-card">
-        <span class="proj-emoji">🐍</span>
+        <div class="proj-icon" style="background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.25);"><svg viewBox="0 0 24 24" fill="none" stroke="#FCD34D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
         <div class="proj-meta" data-en="2024" data-ar="2024">2024</div>
         <div class="proj-name" data-en="Python Chatbot" data-ar="شات بوت بلغة Python">Python Chatbot</div>
-        <div class="proj-desc" data-en="Designed and implemented a Python chatbot that handles user queries and automates responses." data-ar="صممت ونفذت شات بوت بلغة Python يتعامل مع استفسارات المستخدمين ويؤتمت الردود.">Designed and implemented a Python chatbot that handles user queries and automates responses.</div>
+        <div class="proj-desc" data-en="A chatbot written in Python that answers user questions and automates replies." data-ar="شات بوت مكتوب بلغة Python يجاوب على أسئلة المستخدمين ويؤتمت الردود.">A chatbot written in Python that answers user questions and automates replies.</div>
         <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Chatbot</span></div>
       </div>
     </div>
@@ -974,7 +982,7 @@ body.ar .hero-typed{letter-spacing:0;font-family:'Tajawal',sans-serif;}
       <div class="edu-card reveal">
         <div class="edu-degree" data-en="BSc Software Engineering" data-ar="بكالوريوس هندسة البرمجيات">BSc Software Engineering</div>
         <div class="edu-uni" data-en="Üsküdar University · Istanbul, Türkiye · 2023" data-ar="جامعة أوسكودار · إسطنبول، تركيا · 2023">Üsküdar University · Istanbul, Türkiye · 2023</div>
-        <div class="edu-gpa" data-en="Student Affairs volunteer, 2022 — 2023" data-ar="متطوع في شؤون الطلاب، 2022 — 2023">Student Affairs volunteer, 2022 — 2023</div>
+        <div class="edu-gpa" data-en="Student Affairs volunteer, 2022–2023" data-ar="متطوع في شؤون الطلاب، 2022–2023">Student Affairs volunteer, 2022–2023</div>
       </div>
       <div class="edu-card reveal d1">
         <div class="edu-degree" data-en="Certifications" data-ar="الشهادات">Certifications</div>
@@ -1086,23 +1094,26 @@ bars.forEach(b=>barObs.observe(b));
 // ── LANGUAGE TOGGLE ───────────────────────────────────────────────────────
 let currentLang = 'en';
 const TYPED = {
-  en:['IT Service Delivery & Operations','Networking & VoIP','Google Workspace & AWS','Cybersecurity & ISO 27001','IT Budgeting & Pre-Sales'],
-  ar:['تقديم خدمات وعمليات تقنية المعلومات','الشبكات والاتصالات الصوتية','Google Workspace و AWS','الأمن السيبراني و ISO 27001','ميزانيات التقنية والدراسات الفنية']
+  en:['IT service delivery and operations','Networks and VoIP','Google Workspace and AWS','Security and ISO 27001','IT budgets and pre-sales'],
+  ar:['تقديم خدمات وعمليات التقنية','الشبكات والاتصالات الصوتية','Google Workspace و AWS','أمن المعلومات و ISO 27001','ميزانيات التقنية ودراسات العروض']
 };
 function applyTranslations(){
   const attr = currentLang === 'ar' ? 'data-ar' : 'data-en';
   document.querySelectorAll('[data-en]').forEach(el=>{ el.innerHTML = el.getAttribute(attr); });
-  document.getElementById('lang-btn').innerHTML = currentLang === 'ar' ? 'English' : 'عربي';
+  document.querySelectorAll('#lang-switch button').forEach(b=>{ const on = b.dataset.lang === currentLang; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on); });
 }
-function toggleLang(){
-  currentLang = currentLang === 'en' ? 'ar' : 'en';
-  const isAr = currentLang === 'ar';
+function setLang(lang, save){
+  if(lang !== 'ar' && lang !== 'en') return;
+  currentLang = lang;
+  const isAr = lang === 'ar';
   document.body.classList.toggle('ar', isAr);
-  document.documentElement.setAttribute('lang', isAr ? 'ar' : 'en');
+  document.documentElement.setAttribute('lang', lang);
   document.documentElement.setAttribute('dir', isAr ? 'rtl' : 'ltr');
   applyTranslations();
   tIdx = 0; cIdx = 0; deleting = false;
+  if(save !== false){ try{ localStorage.setItem('lang', lang); }catch(e){} }
 }
+function toggleLang(){ setLang(currentLang === 'en' ? 'ar' : 'en'); }
 
 // ── TYPED ROLE ────────────────────────────────────────────────────────────
 const typedEl = document.getElementById('typed');
@@ -1120,6 +1131,9 @@ function typeLoop(){
   setTimeout(typeLoop, delay);
 }
 setTimeout(typeLoop, 2100);
+
+// ── INITIAL LANGUAGE (?lang=ar or last choice) ────────────────────────────
+(function(){ let l = new URLSearchParams(location.search).get('lang'); if(!l){ try{ l = localStorage.getItem('lang'); }catch(e){} } if(l === 'ar') setLang('ar', false); })();
 
 // ── SCROLL PROGRESS ───────────────────────────────────────────────────────
 const prog = document.getElementById('scroll-progress');
